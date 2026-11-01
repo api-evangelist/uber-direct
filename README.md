@@ -1,4 +1,4 @@
-# Uber Direct (uber-direct)
+# Uber Direct
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,54 +66,122 @@
 
 Uber Direct is Uber's last-mile delivery-as-a-service platform that lets merchants dispatch couriers via the Uber network for on-demand and scheduled deliveries.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/uber-direct/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/uber-direct/refs/heads/main/apis.yml)
+**Areas:** Logistics · Last Mile Delivery · Couriers · Fulfillment · DaaS
 
-## Tags
+## Uber Direct on APIs.io
 
-- Logistics
-- Last Mile Delivery
-- Couriers
-- Fulfillment
-- DaaS
+Everything profiled for Uber Direct is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/uber-direct/](https://apis.io/providers/uber-direct/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (2)
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-08
+- [Uber Direct API](https://apis.io/apis/uber-direct/uber-direct-api/) — Uber Direct API (DaaS) for quoting, creating, tracking, and managing deliveries through the Uber courier network. Includes Direct, Organizations, Courier…
+- [Uber Direct Customers API](https://apis.io/apis/uber-direct/uber-direct-customers-api/) — The Customers API from Uber Direct — 2 operation(s) for customers.
 
-## APIs
+### Published properties
 
-### Uber Direct API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Uber Direct API (DaaS) for quoting, creating, tracking, and managing deliveries through the Uber courier network. Includes Direct, Organizations, Courier Pick & Pack, Refund, and Business Location Management APIs plus webhook subscriptions.
+#### Agentic access (1)
 
-- **Human URL:** [https://developer.uber.com/docs/deliveries](https://developer.uber.com/docs/deliveries)
-- **Base URL:** `https://api.uber.com/v1/customers`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Uber Direct Agentic Access](https://apis.io/agentic-access/uber-direct/uber-direct-agentic-access/)
 
-- Logistics
-- Delivery
-- REST
+#### Collections (2)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://developer.uber.com/docs/deliveries)
-- [Authentication](https://developer.uber.com/docs/deliveries/guides/authentication)
-- [Postman Collection](collections/uber-direct.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/uber-direct.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Uber Direct API](https://apis.io/collections/uber-direct/open-uber-direct/)
+- [Uber Direct Customers API](https://apis.io/collections/uber-direct/open-uber-direct-customers-api/)
 
-## Common Properties
+#### Security (2)
 
-- [GitHub Organization](https://github.com/uber)
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Uber Direct Authentication](https://apis.io/security/uber-direct/uber-direct-authentication/)
+- [Uber Direct Domain Security](https://apis.io/security/uber-direct/uber-direct-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Uber Direct Scopes](https://apis.io/scopes/uber-direct/uber-direct-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Uber Direct Plans Pricing](https://apis.io/plans/uber-direct/uber-direct-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Uber Direct Rate Limits](https://apis.io/rate-limits/uber-direct/uber-direct-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Uber Direct Finops](https://apis.io/finops/uber-direct/uber-direct-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.uber.com/us/en/business/services/deliveries/)
 - [Documentation](https://developer.uber.com/docs/deliveries)
-- [Plans](plans/uber-direct-plans-pricing.yml)
-- [Rate Limits](rate-limits/uber-direct-rate-limits.yml)
-- [Fin Ops](finops/uber-direct-finops.yml)
-- [Integrations](https://www.uber.com/us/en/marketplace/)
+- [GitHub](https://github.com/uber)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 23.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 45.3 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 5.3 |
+
+**Agent readiness 20.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uber-direct/](https://apis.io/providers/uber-direct/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Uber Direct: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/uber-direct/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
