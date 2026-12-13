@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Uber Direct is Uber's last-mile delivery-as-a-service platform that lets merchants dispatch couriers via the Uber network for on-demand and scheduled deliveries.
+Uber Direct is Uber's last‑mile delivery‑as‑a‑service platform that enables merchants to integrate their applications with Uber’s courier network for on‑demand and scheduled deliveries. The service provides APIs for quoting, creating, tracking, and managing deliveries, as well as handling refunds, business locations, and courier pick‑and‑pack operations. It offers webhook subscriptions for delivery status, courier updates, refunds, and other events, allowing developers to automate and monitor the full delivery lifecycle through a unified API surface.
 
 **Areas:** Logistics · Last Mile Delivery · Couriers · Fulfillment · DaaS
 
@@ -81,11 +81,32 @@ Everything profiled for Uber Direct is published on APIs.io rather than in this 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Uber Direct Webhooks](https://apis.io/asyncapis/uber-direct/uber-direct-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Uber Direct Agentic Access](https://apis.io/agentic-access/uber-direct/uber-direct-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [Delivery](https://apis.io/schemas/uber-direct/uber-direct-delivery/)
+- [DeliveryQuote](https://apis.io/schemas/uber-direct/uber-direct-delivery-quote/)
+- [DeliveryQuoteRequest](https://apis.io/schemas/uber-direct/uber-direct-delivery-quote-request/)
+- [DeliveryRequest](https://apis.io/schemas/uber-direct/uber-direct-delivery-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Uber Direct Context](https://apis.io/jsonld/uber-direct/uber-direct-context/)
 
 #### Collections (2)
 
@@ -93,6 +114,18 @@ Postman and Open Collection request collections.
 
 - [Uber Direct API](https://apis.io/collections/uber-direct/open-uber-direct/)
 - [Uber Direct Customers API](https://apis.io/collections/uber-direct/open-uber-direct-customers-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Uber Direct Customers Api Phrasing Overlay](https://apis.io/overlays/uber-direct/uber-direct-customers-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Uber Direct API Rules](https://apis.io/rules/uber-direct/uber-direct-rules/)
 
 #### Security (2)
 
@@ -135,18 +168,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 23.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 25.9** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 45.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 51.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 20.8** — agent-aware
+**Agent readiness 24.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,8 +202,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uber-direct/](https://apis.io/providers/uber-direct/).
 
